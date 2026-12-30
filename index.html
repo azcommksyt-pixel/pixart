@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>بيكس آرت | صور استثنائية للمشاريع الإبداعية</title>
+    <meta name="description" content="اكتشف صورًا فوتوغرافية عالية الجودة وأسعارًا تناسب سوقك." />
+    <meta property="og:title" content="بيكس آرت" />
+    <meta property="og:description" content="صور استثنائية للمشاريع الإبداعية" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/hero.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav-wrap">
+      <nav class="nav" aria-label="التنقل الرئيسي">
+        <a class="brand" href="#" aria-label="بيكس آرت - الرئيسية">
+          <span class="brand-mark">P</span>
+          <span>بيكس آرت</span>
+        </a>
+        <div class="nav-links">
+          <a class="active" href="#gallery">المعرض</a>
+          <a href="#collections">المجموعات</a>
+          <a href="#pricing">الأسعار</a>
+        </div>
+        <div class="nav-actions">
+          <button class="icon-btn" id="searchButton" aria-label="البحث">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+          </button>
+          <button class="cart-btn" id="cartButton" aria-label="السلة">
+            <svg viewBox="0 0 24 24"><path d="M3 5h2l2.4 9.2a2 2 0 0 0 1.9 1.5h7.9a2 2 0 0 0 1.9-1.4L21 8H7"/><circle cx="10" cy="19" r="1"/><circle cx="18" cy="19" r="1"/></svg>
+            <span id="cartCount">0</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <span class="eyebrow">مكتبة صور مختارة بعناية</span>
+          <h1>صور تصنع <em>التأثير</em></h1>
+          <p>اكتشف مجموعة متجددة من اللقطات المميزة، المثالية للمشاريع الإبداعية والعلامات التجارية.</p>
+          <div class="search-box">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+            <input id="searchInput" type="search" placeholder="ابحث عن طبيعة، سفر، تصميم..." aria-label="بحث في الصور" />
+            <button id="searchSubmit">استكشف</button>
+          </div>
+          <div class="trending">
+            <span>الأكثر بحثًا:</span>
+            <button data-search="طبيعة">طبيعة</button>
+            <button data-search="مدينة">مدن</button>
+            <button data-search="سفر">سفر</button>
+            <button data-search="تصميم">تصميم</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery-section" id="gallery">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">اختيارات المحررين</span>
+            <h2>صور مختارة هذا الأسبوع</h2>
+          </div>
+          <div class="filters" aria-label="تصنيف الصور">
+            <button class="filter active" data-filter="الكل">الكل</button>
+            <button class="filter" data-filter="طبيعة">طبيعة</button>
+            <button class="filter" data-filter="مدن">مدن</button>
+            <button class="filter" data-filter="سفر">سفر</button>
+            <button class="filter" data-filter="تصميم">تصميم</button>
+          </div>
+        </div>
+        <div class="gallery" id="galleryGrid"></div>
+        <button class="load-more" id="loadMore">عرض المزيد</button>
+      </section>
+
+      <section class="collections" id="collections">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">تصفح حسب الإلهام</span>
+            <h2>مجموعات مختارة</h2>
+          </div>
+        </div>
+        <div class="collection-grid">
+          <article class="collection-card tall">
+            <img src="assets/mountain.svg" alt="منظر طبيعي" />
+            <div><span>طبيعة وحياة خارجية</span><strong>١٢٤ صورة</strong></div>
+          </article>
+          <article class="collection-card">
+            <img src="assets/city.svg" alt="مدينة ليلاً" />
+            <div><span>نبض المدن</span><strong>٩٨ صورة</strong></div>
+          </article>
+          <article class="collection-card">
+            <img src="assets/desert.svg" alt="طريق عبر الصحراء" />
+            <div><span>رحلات ومسارات</span><strong>٧٦ صورة</strong></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="pricing" id="pricing">
+        <div>
+          <span class="section-kicker">اشتراك مرن</span>
+          <h2>صورتك المثالية، بسعر يناسبك</h2>
+        </div>
+        <div class="price-card">
+          <span>الحزمة الإبداعية</span>
+          <strong><small>$</small>29 <em>/ شهر</em></strong>
+          <p>١٠ صور عالية الدقة</p>
+          <button id="subscribeButton">ابدأ الاشتراك</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#"><span class="brand-mark">P</span><span>بيكس آرت</span></a>
+      <p>صور تليق بأفكارك.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Pinterest">PI</a>
+        <a href="#" aria-label="Facebook">FB</a>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div class="modal-backdrop" id="modalBackdrop" hidden>
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" id="modalClose" aria-label="إغلاق">×</button>
+        <img id="modalImage" alt="" />
+        <div class="modal-info">
+          <span id="modalCategory"></span>
+          <h3 id="modalTitle"></h3>
+          <strong id="modalPrice"></strong>
+          <button id="modalAdd">أضف للسلة والدفع</button>
+        </div>
+      </div>
+    </div>
+    <div class="modal-backdrop" id="checkoutBackdrop" hidden>
+      <div class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+        <button class="modal-close" id="checkoutClose" aria-label="إغلاق">×</button>
+        <span class="section-kicker">دفع آمن بالعملات المشفرة</span>
+        <h3 id="checkoutTitle">أكمل طلبك</h3>
+        <div class="crypto-options">
+          <button class="crypto-option active" data-token="USDT">USDT</button>
+          <button class="crypto-option" data-token="USDC">USDC</button>
+        </div>
+        <label>الشبكة</label>
+        <select id="cryptoNetwork">
+          <option value="ERC20">Ethereum (ERC20)</option>
+          <option value="BEP20">BNB Chain (BEP20)</option>
+        </select>
+        <div class="wallet-box">
+          <span>عنوان المحفظة</span>
+          <code id="walletAddress">سيتم إضافته بعد تقديم عنوان المحفظة</code>
+        </div>
+        <strong class="checkout-total" id="checkoutTotal">$0</strong>
+        <button class="checkout-confirm" id="checkoutConfirm">تأكيد التحويل</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
